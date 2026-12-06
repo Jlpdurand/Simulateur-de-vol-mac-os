@@ -1,0 +1,4 @@
+#!/bin/bash
+# Lance la fenêtre native (WebKit) avec le moteur de script intégré à macOS : aucune connexion Internet requise.
+DIR="$(cd "$(dirname "$0")/../Resources" && pwd)"
+exec /usr/bin/osascript -l JavaScript "$DIR/main.js" "$DIR"
